@@ -1,0 +1,8 @@
+{
+  "name": "SYS Electrical Work",
+  "description": "जयपुर और आसपास के क्षेत्रों के लिए विश्वसनीय इलेक्ट्रिकल सेवा बुकिंग ऐप — विजिटिंग चार्ज ₹199 (सेवा लेने पर बिल में समायोजित)।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

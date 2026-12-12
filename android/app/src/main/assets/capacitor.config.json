@@ -1,0 +1,14 @@
+{
+	"appId": "com.syselectrical.jaipur",
+	"appName": "SYS Electrical Work",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#091426",
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}

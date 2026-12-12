@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SYS Electrical Work</string>
+    <string name="title_activity_main">SYS Electrical Work</string>
+    <string name="package_name">com.syselectrical.jaipur</string>
+    <string name="custom_url_scheme">com.syselectrical.jaipur</string>
+</resources>
